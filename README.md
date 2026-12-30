@@ -1,1 +1,1 @@
-Ce portfolio à été réalisé a la main, j'ai très peu utilisé l'IA (uniquement pour corriger ma base de système de filtrage des projets en js et pour corriger ma base pour afficher la barre en dessous des liens dans le header en js). Il est responsive en fonction des appareils utilisés.
+Ce portfolio a été réalisé a la main, j'ai très peu utilisé l'IA (uniquement pour corriger ma base de système de filtrage des projets en js et pour corriger ma base pour afficher la barre en dessous des liens dans le header en js). Il est responsive en fonction des appareils utilisés.

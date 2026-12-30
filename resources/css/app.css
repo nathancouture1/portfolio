@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    
+}
+
+header #logo{
+    justify-self: flex-start;
+    margin-left: 20px;
+}
+
+header img{
+    width: 100px;
+}
+
+header nav{
+   margin: auto;
+}
+
+header nav a{
+    color: white;
+    margin-right: 50px;
+    font-size: 18px;
+    padding-bottom: 2px;
+    font-weight: bold;
+}
+
+footer{
+    background-color: black;
+    padding: 30px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: auto;
+}
+
+footer h1{
+    color: white;
+    font-size: 25px;
+}
+
+footer #infos{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    font-size: 20px;
+}
+
+footer #infos div{
+    color: white;
+}
+
+footer #reseaux{
+    display: flex;
+    margin-bottom: 40px;
+}
+
+footer div{
+    display: flex;
+    align-items: center;
+}
+
+footer div i{
+    margin-right: 7px;
+}
+
+footer img{
+    width: 70px;
+    background-color: white;
+    margin-right: 20px;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+footer p{
+    color: white;
+}
+
+@media only screen and (max-width : 700px){
+    header{
+        flex-wrap: wrap;
+    }
+
+    header #burger{
+        display: block;
+        margin-left: auto;
+        margin-right: 20px;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 35px;
+    }
+
+    header nav{
+        display: none;
+        width: 100%;
+        margin: 0;
+    }
+
+    header nav.ouvert {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    header nav a{
+        margin-right: 0;
+        border-bottom: none;
+    }
+
+    header nav a.active{
+        border-bottom: none;
+    }
+
+    footer #infos{
+        flex-direction: column;
+    }
+
+    footer #infos div{
+        margin-top: 3%;
+    }
+}
+
+@media only screen and (min-width : 701px) and (max-width : 1050px){
+    header nav a.active{
+        border-bottom: none;
+    }
+
+}
+

@@ -1,0 +1,293 @@
+#np{
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 600px;
+}
+
+#np h1{
+    position: absolute;
+    color: white
+}
+
+#np #nom{
+    top: 70%;
+    font-size: 40px;
+    font-weight: bold;
+    left: 10%;
+}
+
+#np #statut{
+    top: 83%;
+    font-size: 20px;
+    background-color: #F2F92F;
+    color: black;
+    padding: 10px 30px;
+    left: 10%;
+}
+
+#np h2{
+    position: absolute;
+    color: white;
+    top: 65%;
+    font-weight: bold;
+    font-size: 20px;
+    left: 10%;
+}
+
+#np video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#pre{
+    display: flex;
+    background-color: lightgray;
+    padding: 7%;
+    gap: 60px;
+}
+
+#pre #image{
+    position: relative;
+    width: 80%;
+    background-color: black;
+    aspect-ratio: 16/9;
+    margin-right: 5%;
+}
+
+
+#pre #image img{
+    width: 100%;  
+    position: absolute;
+    top: 10%;
+    left: 5%;
+    height: auto;
+}
+
+
+#pre #txt{
+    display: flex;
+    flex-direction: column;
+}
+
+#pre #txt #tv{
+    display: flex;
+    gap: 25%;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: -6%;
+}
+
+#pre #txt #tv img{
+    width: 25%;
+}
+
+#pre #txt #tv #qjs{
+    width: 200px;
+    margin-bottom: 2%;
+    display: flex;
+    flex-direction: column;
+}
+
+#pre #txt #tv #qjs h1{
+    font-weight: bold;
+    font-size: 30px;
+    text-align: left;
+    position: relative;
+    isolation: isolate;
+    
+}
+
+#pre #txt #tv #qjs h1::after{
+    content: "";
+    position: absolute;
+    border: 5px solid #F2F92F;
+    top: 27px;
+    left: 0;
+    width: 145px;
+    z-index: -1;
+}
+
+#pre #txt #tv #qjs p{
+    text-align: left;
+    font-size: 20px;
+}
+
+#pre #txt #para{
+    max-width: 500px;
+}
+
+#pre #CV{
+    display: flex;
+    background-color: #FF7F00;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 5% auto;
+    width: fit-content;
+}
+
+#projects{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2% 0;
+}
+
+#projects h1{
+    font-weight: bold;
+    font-size: 30px;
+}
+
+#projects #filtres{
+    display: flex;
+    gap: 100px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+#projects #reals{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 50%;
+    margin-top: 40px;
+}
+
+#projects #reals a{
+    display: flex;
+    width: 100%;
+    aspect-ratio: 1/1;
+    align-items: flex-end;
+    border: 2px solid black;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#projects #reals a > img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: middle;
+
+}
+
+#projects #reals a span{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    background-color: black;
+    padding: 10px 0;
+    height: 70px;
+    width: 100%;
+}
+
+#projects #reals span img{
+    height: 45px;
+    object-fit: contain;
+    margin-right: 4%;
+}
+
+#projects #reals h2{
+    margin: 0 auto 0 10px;  
+    color: white;
+    width: 100%;
+    text-wrap: nowrap;
+}
+
+@media only screen and (max-width : 700px){
+    #np{
+        min-height: 500px;
+    }
+
+    #np #nom{
+        font-size: 35px;
+    }
+
+    #pre #image{
+        display: none;
+    }
+
+    #projects #filtres{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    #projects #filtres a{
+        border: 1px solid black;
+        border-radius: 20px;
+        padding: 8px 6px;
+    }
+
+    #projects #reals{
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 20px;
+    }
+
+    #projects #reals a span{
+        height: 55px;
+        gap: 8px;
+        padding: 0 10px;
+    }
+
+    #projects #reals h2{
+        font-size: 14px;
+    }
+
+    #projects #reals a span img{
+        height: 28px;
+    }
+}
+
+
+@media only screen and (min-width : 701px) and (max-width : 1050px){
+    #projects{
+        padding: 5% 0;
+    }
+    #projects #filtres{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    #projects #filtres a{
+        border: 1px solid black;
+        border-radius: 20px;
+        padding: 8px 6px;
+    }
+
+    #projects h1{
+        margin-bottom: 2%;
+    }
+
+    #projects #reals{
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 40px;
+    }
+
+    #projects #reals a span{
+        height: 100px;
+        gap: 8px;
+        padding: 0 10px;
+    }
+
+    #projects #reals h2{
+        font-size: 30px;
+    }
+
+    #projects #reals a span img{
+        height: 60px;
+    }
+}

@@ -7,6 +7,7 @@ export default defineConfig({
     plugins: [
         laravel({
             input: ['resources/css/app.css', 'resources/js/app.js', 'resources/css/index.css', 'resources/js/index.js', 'resources/css/mentions.css'],
+            assets: ['resources/images/**', 'resources/videos/**'],
             refresh: true,
             fonts: [
                 bunny('Instrument Sans', {

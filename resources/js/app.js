@@ -1,4 +1,4 @@
-import.meta.glob(['../images/**', '../videos/**']);
+
 let liens = document.querySelectorAll(".lien");
 let burger = document.getElementById("burger");
 let menu = document.querySelector("header nav");

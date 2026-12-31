@@ -18,7 +18,7 @@
 
     <div id="pre">
         <div id="image">
-            <img src="{{Vite::asset('resources/images/projets/snowride.png')}}" alt="">
+            <img src="{{Vite::asset('resources/images/projets/snowride.webp')}}" alt="">
         </div>
         
         <div id="txt">
@@ -123,7 +123,7 @@
                 </a>
 
                 <a href="https://github.com/nathancouture1/SNOWRIDE" class="web">
-                    <img src="{{Vite::asset('resources/images/projets/snowride.png')}}" alt="image du site snowride">
+                    <img src="{{Vite::asset('resources/images/projets/snowride.webp')}}" alt="image du site snowride">
                     <span>
                         <h2>Site web SNOWRIDE</h2>
                         <img src="{{ Vite::asset('resources/images/logos/html.webp')}}" alt="logo de html">
@@ -156,7 +156,7 @@
                 </a>
 
                  <a href="https://www.youtube.com/watch?v=JVIzi2QHDL0" class="adv">
-                    <img src="{{Vite::asset('resources/images/projets/rod.png')}}" alt="image de run or die">
+                    <img src="{{Vite::asset('resources/images/projets/rod.webp')}}" alt="image de run or die">
                     <span>
                         <h2>Court métrage Run or Die</h2>
                         <img src="{{ Vite::asset('resources/images/logos/pr.webp')}}" alt="logo de première pro">
@@ -164,7 +164,7 @@
                 </a>
 
                   <a href="https://youtube.com/shorts/ruBtHu8lnpo?feature=share" class="adv">
-                    <img src="{{Vite::asset('resources/images/projets/pompiers.png')}}" alt="image de la cathédrale d'Arras">
+                    <img src="{{Vite::asset('resources/images/projets/pompiers.webp')}}" alt="image de la cathédrale d'Arras">
                     <span>
                         <h2>Montage pompiers Arras</h2>
                         <img src="{{ Vite::asset('resources/images/logos/pr.webp')}}" alt="logo de première pro">
@@ -228,15 +228,15 @@
                 </a>
 
                 <a href="{{ asset('fichiers/ga.pdf')}}" class="graph" target="_blank">
-                    <img src="{{Vite::asset('resources/images/projets/ga.png')}}" alt="première de couverture du premier livre">
+                    <img src="{{Vite::asset('resources/images/projets/ga.webp')}}" alt="première de couverture du premier livre">
                     <span>
                         <h2>Série de livre Gator</h2>
                         <img src="{{ Vite::asset('resources/images/logos/canva.webp')}}" alt="logo de canva">
                     </span>    
                 </a>
                 
-                <a href="{{ Vite::asset('resources/images/projets/lego.jpg')}}" class="graph" target="_blank">
-                    <img src="{{Vite::asset('resources/images/projets/lego.jpg')}}" alt="affiche rebranding lego">
+                <a href="{{ Vite::asset('resources/images/projets/lego.webp')}}" class="graph" target="_blank">
+                    <img src="{{Vite::asset('resources/images/projets/lego.webp')}}" alt="affiche rebranding lego">
                     <span>
                         <h2>Rebranding Lego</h2>
                         <img src="{{ Vite::asset('resources/images/logos/photoshop.webp')}}" alt="logo de photoshop">
@@ -252,24 +252,24 @@
                     </span>    
                 </a>
 
-                <a href="{{ Vite::asset('resources/images/projets/legooce.jpg')}}" class="graph" target="_blank">
-                    <img src="{{Vite::asset('resources/images/projets/legooce.jpg')}}" alt="affiche lego ocean">
+                <a href="{{ Vite::asset('resources/images/projets/legooce.webp')}}" class="graph" target="_blank">
+                    <img src="{{Vite::asset('resources/images/projets/legooce.webp')}}" alt="affiche lego ocean">
                     <span>
                         <h2>Affiche Lego ocean</h2>
                         <img src="{{ Vite::asset('resources/images/logos/photoshop.webp')}}" alt="logo de photoshop">
                     </span>    
                 </a>
 
-                <a href="{{ Vite::asset('resources/images/projets/ikea.jpg')}}" class="graph" target="_blank">
-                    <img src="{{Vite::asset('resources/images/projets/ikea.jpg')}}" alt="affiche ikea">
+                <a href="{{ Vite::asset('resources/images/projets/ikea.webp')}}" class="graph" target="_blank">
+                    <img src="{{Vite::asset('resources/images/projets/ikea.webp')}}" alt="affiche ikea">
                     <span>
                         <h2>Affiche Ikea</h2>
                         <img src="{{ Vite::asset('resources/images/logos/photoshop.webp')}}" alt="logo de photoshop">
                     </span>    
                 </a>
 
-                <a href="{{ Vite::asset('resources/images/projets/merlin.jpg')}}" class="graph" target="_blank">
-                    <img src="{{Vite::asset('resources/images/projets/merlin.jpg')}}" alt="affiche merlin">
+                <a href="{{ Vite::asset('resources/images/projets/merlin.webp')}}" class="graph" target="_blank">
+                    <img src="{{Vite::asset('resources/images/projets/merlin.webp')}}" alt="affiche merlin">
                     <span>
                         <h2>Affiche Merlin</h2>
                         <img src="{{ Vite::asset('resources/images/logos/photoshop.webp')}}" alt="logo de photoshop">

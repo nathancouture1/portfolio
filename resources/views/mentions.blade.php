@@ -9,7 +9,7 @@
     <h2>1. Éditeur du site</h2>
 
     <p>
-        Le site nathancouture.vercel.app (accessible à l’adresse <a href="https://nathancouture.vercel.app">https://nathancouture.fr</a>) est édité par : Nathan Couture, Étudiant.
+        Le site nathancouture.vercel.app (accessible à l’adresse <a href="https://nathancouture.vercel.app">https://nathancouture.vercel.app</a>) est édité par : Nathan Couture, Étudiant.
         <br>
         • Adresse : Eleu-dit-Leauwette, 62300
         <br>

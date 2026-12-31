@@ -122,7 +122,7 @@ Aucun pipeline de tests automatisés n'est en place.
 - [Docker](https://docs.docker.com/) et [FrankenPHP](https://frankenphp.dev/docs/) : image du serveur PHP.
 - [TiDB Cloud](https://docs.pingcap.com/tidbcloud/) : base de données en ligne compatible MySQL.
 
-Comptes nécessaires : GitHub (`nathancouture1`), Vercel et TiDB Cloud.
+Comptes nécessaires : GitHub , Vercel et TiDB Cloud.
 
 ## Documentation
 

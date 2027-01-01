@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Nathan Couture</title>
+    <meta name="description" content="Portfolio de Nathan Couture, étudiant en BUT MMI à l'IUT de Lens : sites web, designs, vidéos et graphisme.">
+	<title>Nathan Couture – Portfolio, développeur web (BUT MMI, Lens)</title>
     @vite(['resources/css/app.css'])
     @vite(['resources/js/app.js'])
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
